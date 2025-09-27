@@ -33,6 +33,10 @@ import { AjoutproduitComponent } from './pages/ajoutproduit/ajoutproduit.compone
 import { ProduitsComponent } from './pages/produits/produits.component';
 import { DetailsproduitsComponent } from './pages/detailsproduits/detailsproduits.component';
 import { ModifierproduitComponent } from './pages/modifierproduit/modifierproduit.component';
+import { ChartsComponent } from './pages/charts/charts.component';
+import {NgChartsModule} from "ng2-charts";
+import { AdminComponent } from './admin/admin.component';
+import { UnauthorizedComponent } from './unauthorized/unauthorized.component';
 
 @NgModule({
   declarations: [
@@ -49,7 +53,10 @@ import { ModifierproduitComponent } from './pages/modifierproduit/modifierprodui
     AjoutproduitComponent,
     ProduitsComponent,
     DetailsproduitsComponent,
-    ModifierproduitComponent
+    ModifierproduitComponent,
+    ChartsComponent,
+    AdminComponent,
+    UnauthorizedComponent
   ],
   imports: [
     AppRoutingModule,
@@ -71,6 +78,7 @@ import { ModifierproduitComponent } from './pages/modifierproduit/modifierprodui
     MatPaginatorModule,
     MatDialogModule,
     MatTableModule,
+    NgChartsModule
   ],
   providers: [HttpClient],
   bootstrap: [AppComponent]
